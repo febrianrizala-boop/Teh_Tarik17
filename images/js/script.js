@@ -17,7 +17,7 @@
       ["Space", "pages/space.html", "space"], ["Contact", "pages/contact.html", "contact"]
     ];
     const nav = links.map(([label, href, id]) => '<a href="' + path(href) + '"' + (page === id ? ' aria-current="page"' : "") + ">" + label + "</a>").join("");
-    header.innerHTML = '<div class="topbar"><a class="brand" href="' + path("index.html") + '" aria-label="TEH TARIK 17 Home"><img class="brand-logo" src="' + path("images/teh-tarik-17-logo.jpeg") + '" alt="Logo TEH TARIK 17"><span class="brand-name">TEH TARIK <b>17</b><small>TEA, PULLED WITH CARE</small></span></a>' +
+    header.innerHTML = '<div class="topbar"><a class="brand" href="' + path("index.html") + '" aria-label="TEH TARIK 17 Home"><img class="brand-logo" src="' + path("images/teh-tarik-17-logo.png") + '" alt="Logo TEH TARIK 17"></a>' +
       '<nav class="desktop-nav" aria-label="Navigasi utama">' + nav + '</nav><div class="nav-actions"><a class="cart-link" href="' + path("pages/order.html") + '" aria-label="View Cart, 0 items" title="View Cart"><i class="bi bi-bag"></i><span class="cart-count" data-cart-count>0</span><span class="cart-label">View Cart</span></a><a class="profile-link" href="' + path("pages/profile.html") + '" aria-label="Profile"><i class="bi bi-person-circle"></i></a><a class="button button-dark nav-order" href="' + path("pages/order.html") + '">Order Now <i class="bi bi-arrow-up-right"></i></a><button class="menu-toggle" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button></div></div>' +
       '<div class="mobile-menu" aria-hidden="true"><nav aria-label="Navigasi mobile">' + nav + '</nav><a class="button button-light" href="' + path("pages/order.html") + '">Order Now <i class="bi bi-arrow-up-right"></i></a><div class="mobile-menu-note">Every Sip Has Its Own Story.</div></div>';
   }
@@ -31,7 +31,7 @@
   function renderFooter() {
     const footer = document.querySelector("#site-footer");
     if (!footer) return;
-    footer.innerHTML = '<div class="footer-main"><div class="footer-brand"><a class="brand brand-footer" href="' + path("index.html") + '" aria-label="TEH TARIK 17 Home"><img class="brand-logo" src="' + path("images/teh-tarik-17-logo.jpeg") + '" alt="Logo TEH TARIK 17"><span class="brand-name">TEH TARIK <b>17</b><small>TEA, PULLED WITH CARE</small></span></a><p>' + config.tagline + '<br>Nikmati kelezatan dalam setiap tarikan.</p><div class="social-row">' + socialLinks() + '</div></div>' +
+    footer.innerHTML = '<div class="footer-main"><div class="footer-brand"><a class="brand brand-footer" href="' + path("index.html") + '" aria-label="TEH TARIK 17 Home"><img class="brand-logo" src="' + path("images/teh-tarik-17-logo.png") + '" alt="Logo TEH TARIK 17"></a><p>' + config.tagline + '<br>Nikmati kelezatan dalam setiap tarikan.</p><div class="social-row">' + socialLinks() + '</div></div>' +
       '<div class="footer-col"><h3>Explore</h3><a href="' + path("pages/menu.html") + '">Our Menu</a><a href="' + path("pages/order.html") + '">Reservation & Order</a><a href="' + path("pages/space.html") + '">Our Space</a><a href="' + path("pages/about.html") + '">Our Story</a><a href="' + path("pages/profile.html") + '">Profile</a></div>' +
       '<div class="footer-col footer-contact"><h3>Say hello</h3><a ' + external(whatsappUrl) + '><i class="bi bi-whatsapp"></i> ' + displayPhone() + '</a>' +
       config.instagram.map((item) => '<a ' + external(item.url) + '><i class="bi bi-instagram"></i> ' + item.username + '</a>').join("") +

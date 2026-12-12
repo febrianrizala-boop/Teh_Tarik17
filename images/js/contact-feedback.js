@@ -8,6 +8,8 @@
   const count = document.querySelector("[data-feedback-count]");
   const status = document.querySelector("[data-feedback-status]");
   const fallbackLink = document.querySelector("[data-feedback-whatsapp-link]");
+  const productOptions = form.querySelector("[data-feedback-product-options]");
+  const base = document.body.dataset.base || ".";
   const groups = {
     products: form.querySelector('[data-feedback-group="products"]'),
     aspects: Array.from(form.querySelectorAll('[data-feedback-group="aspects"]'))
@@ -16,6 +18,23 @@
     products: form.querySelector('[data-feedback-error="products"]'),
     aspects: form.querySelector('[data-feedback-error="aspects"]')
   };
+
+  function renderProductOptions() {
+    if (!productOptions) return;
+    if (!Array.isArray(window.TT17_PRODUCTS)) {
+      console.error("Data produk TEH TARIK 17 tidak tersedia.");
+      return;
+    }
+    productOptions.innerHTML = window.TT17_PRODUCTS.map((product) => {
+      const imagePath = base + "/images/products/" + product.image;
+      return '<label class="feedback-option feedback-product-option">' +
+        '<input type="checkbox" name="products[]" value="' + product.name + '">' +
+        '<span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span>' +
+        '<img src="' + imagePath + '" alt="' + product.name + '" loading="lazy">' +
+        '<span class="feedback-option-text">' + product.name + '</span>' +
+        '</label>';
+    }).join("");
+  }
 
   function updateCount() {
     const characters = messageField.value.length;
@@ -78,6 +97,7 @@
     clearStatus();
   });
   form.addEventListener("input", clearStatus);
+  renderProductOptions();
   form.querySelectorAll('input[type="checkbox"]').forEach((input) => {
     input.addEventListener("change", function () {
       const groupName = input.name === "products[]" ? "products" : "aspects";

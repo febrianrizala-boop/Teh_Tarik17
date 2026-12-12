@@ -18,6 +18,7 @@ Foto stok bersumber dari Unsplash, yang menyediakan foto di bawah Unsplash Licen
 - Halaman Home, Menu, Order, Space, Contact, About, dan Profile.
 - Keranjang bersama antarhalaman berbasis LocalStorage.
 - Filter menu, ubah jumlah/hapus produk, ringkasan total, dan pemesanan WhatsApp.
+- Kritik dan saran divalidasi lalu disiapkan untuk dikirim melalui WhatsApp; tidak disimpan di server.
 - Profil dan riwayat tersimpan lokal di browser; tidak ada backend, login, atau sinkronisasi akun.
 - Navigasi mobile, tata letak responsif, dan animasi yang menghormati preferensi reduced motion.
 

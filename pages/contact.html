@@ -4,109 +4,149 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#1d3024">
-  <meta name="description" content="Hubungi TEH TARIK 17 melalui WhatsApp, Instagram, TikTok, atau kunjungi alamat kami di Wirun.">
-  <title>Contact — TEH TARIK 17</title>
+  <meta name="description" content="Sampaikan kritik dan saran Anda untuk membantu TEH TARIK 17 menjadi lebih baik.">
+  <title>Kritik dan Saran — TEH TARIK 17</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="../css/style.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/contact-feedback.css">
 </head>
 <body data-page="contact" data-base="..">
   <header id="site-header"></header>
-  <main class="contact-page">
-    <section class="contact-hero" aria-labelledby="contact-hero-title">
-      <div class="container contact-hero-content reveal">
-        <div class="contact-hero-kicker">LET'S CONNECT WITH US</div>
-        <h1 id="contact-hero-title">We'd Love to<br><span>Hear From You</span></h1>
-        <p>Every great tea moment starts with a conversation. We’re here for your questions, orders, and good stories.</p>
-        <a class="button button-light contact-hero-button" data-contact-whatsapp target="_blank" rel="noopener noreferrer" href="#">
-          Chat With Us <i class="bi bi-arrow-up-right"></i>
-        </a>
-        <div class="contact-hero-caption"><span></span> A real person, just one message away</div>
-      </div>
-    </section>
+  <main class="feedback-page">
+    <section class="feedback-section" aria-labelledby="feedback-title">
+      <div class="feedback-container">
+        <header class="feedback-heading">
+          <div class="eyebrow">Kami mendengarkan</div>
+          <h1 id="feedback-title">Kritik dan <span>Saran</span></h1>
+          <p>Pendapat Anda sangat berarti bagi kami. Bantu TEH TARIK 17 menjadi lebih baik dengan menyampaikan kritik dan saran Anda.</p>
+        </header>
 
-    <section class="contact-channels-section" aria-labelledby="contact-channels-title">
-      <div class="container">
-        <div class="contact-section-heading reveal">
-          <div class="eyebrow">Good conversations start here</div>
-          <h2 id="contact-channels-title">Choose your way <em>to say hello.</em></h2>
-        </div>
-        <div class="contact-channel-grid" data-contact-channels></div>
-      </div>
-    </section>
+        <form class="feedback-form" data-feedback-form novalidate>
+          <section class="feedback-block" aria-labelledby="customer-details-title">
+            <div class="feedback-block-heading">
+              <span class="feedback-step" aria-hidden="true">01</span>
+              <div>
+                <h2 id="customer-details-title">Data Pelanggan</h2>
+                <p>Informasi ini membantu kami memahami dan menindaklanjuti masukan Anda.</p>
+              </div>
+            </div>
+            <div class="feedback-customer-fields">
+              <div class="feedback-field">
+                <label for="feedback-name">Nama Lengkap <span aria-hidden="true">*</span></label>
+                <input id="feedback-name" name="fullName" type="text" autocomplete="name" placeholder="Masukkan nama lengkap" required>
+              </div>
+              <div class="feedback-field">
+                <label for="feedback-email">Email <span aria-hidden="true">*</span></label>
+                <input id="feedback-email" name="email" type="email" autocomplete="email" placeholder="nama@email.com" required>
+              </div>
+            </div>
+          </section>
 
-    <section class="contact-details-section" aria-label="Location and business hours">
-      <div class="container contact-details-grid">
-        <article class="contact-location-card reveal">
-          <div class="contact-detail-icon"><i class="bi bi-geo-alt"></i></div>
-          <div class="contact-detail-kicker">COME FIND US</div>
-          <h2>A good cup<br>is closer than you think.</h2>
-          <address data-contact-address></address>
-          <a class="button button-light contact-location-button" data-contact-maps target="_blank" rel="noopener noreferrer" href="#">
-            View Location <i class="bi bi-arrow-up-right"></i>
-          </a>
-          <span class="contact-location-mark" aria-hidden="true">17</span>
-        </article>
-        <article class="contact-hours-card reveal">
-          <div class="contact-hours-icon"><i class="bi bi-clock-history"></i></div>
-          <div class="eyebrow">PLAN YOUR VISIT</div>
-          <h2>We’ll be ready<br>when you are.</h2>
-          <p>Drop by for your favorite tea tarik and a little moment to slow down.</p>
-          <div class="contact-hours-label">BUSINESS HOURS</div>
-          <strong class="contact-hours-value" data-contact-hours>Informasi jam operasional belum tersedia.</strong>
-          <span class="contact-hours-note">For the latest updates, reach us through WhatsApp.</span>
-        </article>
-      </div>
-    </section>
+          <section class="feedback-block" aria-labelledby="feedback-products-title">
+            <div class="feedback-block-heading">
+              <span class="feedback-step" aria-hidden="true">02</span>
+              <div>
+                <h2 id="feedback-products-title">Produk yang Ingin Anda Kritik</h2>
+                <p id="feedback-products-help">Pilih satu atau lebih produk yang ingin Anda beri masukan.</p>
+              </div>
+            </div>
+            <fieldset class="feedback-fieldset" data-feedback-group="products" aria-describedby="feedback-products-help feedback-products-error">
+              <legend class="visually-hidden">Pilih produk yang ingin dikritik</legend>
+              <div class="feedback-options feedback-product-options">
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Original"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Original</span></label>
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Cokelat"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Cokelat</span></label>
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Matcha"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Matcha</span></label>
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Milo"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Milo</span></label>
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Jumbo"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Jumbo</span></label>
+                <label class="feedback-option"><input type="checkbox" name="products[]" value="Teh Tarik Brown Sugar"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Teh Tarik Brown Sugar</span></label>
+              </div>
+              <p class="feedback-error" id="feedback-products-error" data-feedback-error="products" hidden>Pilih minimal satu produk.</p>
+            </fieldset>
+          </section>
 
-    <section class="contact-inquiry-section" aria-labelledby="contact-form-title">
-      <div class="container contact-inquiry-grid">
-        <div class="contact-inquiry-copy reveal">
-          <div class="eyebrow">We’re listening</div>
-          <h2 id="contact-form-title">Tell us what’s<br><em>on your mind.</em></h2>
-          <p>Send us a note and we’ll help you with menu questions, orders, or anything TEH TARIK 17.</p>
-          <div class="contact-inquiry-signature"><span><i class="bi bi-chat-heart"></i></span> Made with care, answered with care.</div>
-        </div>
-        <form class="contact-form reveal" data-contact-form>
-          <div class="contact-form-fields">
-            <div class="contact-form-field">
-              <label for="contact-full-name">Full Name</label>
-              <input id="contact-full-name" name="fullName" type="text" autocomplete="name" placeholder="Your name" required>
+          <section class="feedback-block" aria-labelledby="feedback-aspects-title">
+            <div class="feedback-block-heading">
+              <span class="feedback-step" aria-hidden="true">03</span>
+              <div>
+                <h2 id="feedback-aspects-title">Apa yang Ingin Anda Kritik?</h2>
+                <p id="feedback-aspects-help">Anda boleh memilih lebih dari satu aspek.</p>
+              </div>
             </div>
-            <div class="contact-form-field">
-              <label for="contact-email">Email Address</label>
-              <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+            <div class="feedback-aspect-grid">
+              <fieldset class="feedback-fieldset feedback-aspect-group" data-feedback-group="aspects" aria-describedby="feedback-aspects-help feedback-aspects-error">
+                <legend>Rasa dan Kualitas</legend>
+                <div class="feedback-options">
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Rasa kurang manis"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Rasa kurang manis</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Rasa terlalu manis"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Rasa terlalu manis</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Rasa teh kurang terasa"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Rasa teh kurang terasa</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Rasa susu kurang terasa"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Rasa susu kurang terasa</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Rasa kurang creamy"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Rasa kurang creamy</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Kualitas rasa tidak konsisten"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Kualitas rasa tidak konsisten</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="feedback-fieldset feedback-aspect-group" data-feedback-group="aspects">
+                <legend>Ukuran dan Kemasan</legend>
+                <div class="feedback-options">
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Ukuran cup terlalu kecil"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Ukuran cup terlalu kecil</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Ukuran cup terlalu besar"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Ukuran cup terlalu besar</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Kemasan kurang menarik"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Kemasan kurang menarik</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Tutup cup kurang rapat"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Tutup cup kurang rapat</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="feedback-fieldset feedback-aspect-group" data-feedback-group="aspects">
+                <legend>Harga dan Pelayanan</legend>
+                <div class="feedback-options">
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Harga kurang sesuai"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Harga kurang sesuai</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Pelayanan kurang ramah"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Pelayanan kurang ramah</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Pesanan terlalu lama"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Pesanan terlalu lama</span></label>
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Kesalahan pesanan"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Kesalahan pesanan</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="feedback-fieldset feedback-aspect-group" data-feedback-group="aspects">
+                <legend>Lainnya</legend>
+                <div class="feedback-options">
+                  <label class="feedback-option"><input type="checkbox" name="aspects[]" value="Hal lainnya"><span class="feedback-check" aria-hidden="true"><i class="bi bi-check2"></i></span><span class="feedback-option-text">Hal lainnya</span></label>
+                </div>
+              </fieldset>
             </div>
-            <div class="contact-form-field contact-form-field-wide">
-              <label for="contact-subject">Subject</label>
-              <input id="contact-subject" name="subject" type="text" placeholder="What can we help with?" required>
+            <p class="feedback-error" id="feedback-aspects-error" data-feedback-error="aspects" hidden>Pilih minimal satu aspek kritik.</p>
+          </section>
+
+          <section class="feedback-block feedback-message-block" aria-labelledby="feedback-message-title">
+            <div class="feedback-block-heading">
+              <span class="feedback-step" aria-hidden="true">04</span>
+              <div>
+                <h2 id="feedback-message-title">Jelaskan Kritik dan Saran Anda</h2>
+                <p>Ceritakan pengalaman Anda agar kami dapat melakukan perbaikan.</p>
+              </div>
             </div>
-            <div class="contact-form-field contact-form-field-wide">
-              <label for="contact-message">Your Message</label>
-              <textarea id="contact-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            <div class="feedback-field">
+              <label class="visually-hidden" for="feedback-message">Jelaskan Kritik dan Saran Anda</label>
+              <textarea id="feedback-message" name="message" rows="5" minlength="10" placeholder="Contoh: Teh Tarik Original rasanya kurang manis dan ukuran cup menurut saya terlalu kecil. Semoga ke depannya bisa ditingkatkan." aria-describedby="feedback-message-count" required></textarea>
+              <div class="feedback-message-meta">
+                <span>Minimal 10 karakter</span>
+                <span id="feedback-message-count" data-feedback-count aria-live="polite">0 karakter</span>
+              </div>
             </div>
-          </div>
-          <div class="contact-form-footer">
-            <p>Your message will be prepared in WhatsApp.</p>
-            <button class="button button-dark contact-submit-button" type="submit">Send Message <i class="bi bi-arrow-up-right"></i></button>
+          </section>
+
+          <div class="feedback-submit-area">
+            <p class="feedback-storage-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Formulir ini belum terhubung ke sistem penyimpanan. Pesan akan disiapkan di WhatsApp dan baru terkirim setelah Anda menekan <strong>Kirim</strong> di WhatsApp.</p>
+            <p class="feedback-status" data-feedback-status role="status" aria-live="polite" hidden></p>
+            <a class="feedback-fallback-link" data-feedback-whatsapp-link target="_blank" rel="noopener noreferrer" href="#" hidden>Buka WhatsApp secara manual <i class="bi bi-arrow-up-right"></i></a>
+            <button class="button button-dark feedback-submit-button" type="submit">Kirim Kritik dan Saran <i class="bi bi-arrow-up-right"></i></button>
           </div>
         </form>
       </div>
     </section>
-
-    <section class="contact-social-section" aria-labelledby="contact-social-title">
-      <div class="container">
-        <div class="contact-social-heading reveal">
-          <div class="eyebrow">A little more of our world</div>
-          <h2 id="contact-social-title">Follow Our Journey</h2>
-          <p>See what’s brewing, meet the moments, and stay close to TEH TARIK 17.</p>
-        </div>
-        <div class="social-cards contact-social-cards" data-contact-social-cards></div>
-      </div>
-    </section>
   </main>
   <footer id="site-footer" class="site-footer"></footer>
-  <script src="../images/js/config.js"></script><script src="../images/js/products.js"></script><script src="../images/js/cart.js"></script><script src="../images/js/script.js"></script>
+  <script src="../images/js/config.js"></script>
+  <script src="../images/js/products.js"></script>
+  <script src="../images/js/cart.js"></script>
+  <script src="../images/js/script.js"></script>
+  <script src="../images/js/contact-feedback.js"></script>
 </body>
 </html>
